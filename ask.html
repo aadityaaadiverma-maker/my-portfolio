@@ -1,0 +1,90 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Ask my portfolio — Aaditya Verma</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Sacramento&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{height:100vh;height:100dvh;overflow:hidden;display:grid;grid-template-columns:1fr minmax(320px,400px);background:radial-gradient(80% 70% at 35% 40%,#0c4a08,#020702 75%);color:#f2f7ef;font:15px/1.55 Poppins,system-ui,sans-serif}
+a{color:inherit}#back{position:fixed;z-index:5;top:16px;left:18px;font-weight:600;text-decoration:none}
+#stage{position:relative;min-height:0;overflow:hidden}
+#me{position:absolute;bottom:0;left:0;width:100%;height:94%}
+#beam{position:absolute;left:50%;top:0;width:min(520px,90%);height:82%;translate:-50% 0;background:linear-gradient(#fff6c0ee,#ffc62b55 60%,#ffc62b00);clip-path:polygon(42% 0,58% 0,100% 100%,0 100%);opacity:0;transform-origin:top;transform:scaleY(0);transition:.7s;mix-blend-mode:screen;pointer-events:none}
+.gold #beam{opacity:.75;transform:none}
+#gift{position:absolute;left:50%;bottom:20%;translate:-50% 0;width:min(290px,80%);text-align:center;text-decoration:none;color:#241a00;background:linear-gradient(135deg,#fff3b0,#ffc62b);border-radius:16px;padding:14px;box-shadow:0 0 45px #ffc62bcc;opacity:0;visibility:hidden;scale:.3;transition:.6s .45s cubic-bezier(.2,1.6,.4,1)}
+.gold #gift{opacity:1;visibility:visible;scale:1}#gift b{display:block;font-size:1.05rem}#gift small{font-weight:600}
+.spark{position:absolute;top:-10px;width:6px;height:6px;border-radius:50%;background:#ffe58a;box-shadow:0 0 10px #ffc62b;animation:fall 1.8s linear forwards;pointer-events:none}
+@keyframes fall{to{translate:0 80vh;opacity:0}}
+#chat{display:flex;flex-direction:column;min-height:0;background:#031003e6;border-left:1px solid #bfffb026;padding:18px;gap:10px}
+h1{font:400 2rem Sacramento,cursive;color:#22e600}#chat>small{color:#9db09a;font-size:.72rem}
+#log{flex:1;overflow-y:auto;display:flex;flex-direction:column;gap:8px}
+#log p{padding:9px 13px;border-radius:14px;max-width:90%;background:#0e230d;font-size:.86rem}#log p.u{align-self:flex-end;background:#22e600;color:#021200}
+#chips{display:flex;flex-wrap:wrap;gap:6px}button{font:inherit;cursor:pointer}
+#chips button{font-size:.74rem;background:none;color:#f2f7ef;border:1px solid #bfffb040;border-radius:20px;padding:5px 11px}
+form{display:flex;gap:8px}input{flex:1;min-width:0;font:inherit;color:inherit;background:#010401;border:1px solid #bfffb040;border-radius:10px;padding:10px}
+form button{border:0;border-radius:10px;background:#22e600;color:#021200;font-weight:600;padding:0 16px}
+.body{transform-origin:300px 700px;animation:breathe 4s ease-in-out infinite}@keyframes breathe{50%{transform:scale(1.012)}}
+.lid{transform-box:fill-box;transform-origin:center;animation:blink 5s infinite}@keyframes blink{0%,94%,100%{transform:scaleY(1)}96%{transform:scaleY(.08)}}
+.arm{transition:transform .7s cubic-bezier(.3,1.4,.5,1)}.gold .arm.l{transform:translate(55px,-35px)}.gold .arm.r{transform:translate(-55px,-35px)}
+#mouth{transform-box:fill-box;transform-origin:center}.talk #mouth{animation:talk .22s infinite alternate}@keyframes talk{to{transform:scaleY(2.6)}}
+@media(max-width:760px){body{grid-template-columns:1fr;grid-template-rows:46% 54%}#chat{border-left:0;border-top:1px solid #bfffb026;padding:10px 14px}h1{font-size:1.5rem}#gift{bottom:19%;padding:9px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<a id="back" href="index.html">← Portfolio</a>
+<main id="stage">
+<svg id="me" viewBox="0 0 600 700" preserveAspectRatio="xMidYMax meet" role="img" aria-label="Animated figure of Aaditya">
+<g class="body">
+<path d="M130 700Q135 440 235 400H365Q465 440 470 700Z" fill="#242b38"/>
+<path d="M255 398L300 520L345 398Z" fill="#eef0f4"/><path d="M255 398L300 520L268 540L225 420ZM345 398L300 520L332 540L375 420Z" fill="#303949"/>
+<rect x="265" y="320" width="70" height="90" rx="28" fill="#a96f4b"/>
+<ellipse cx="197" cy="240" rx="18" ry="27" fill="#b97c55"/><ellipse cx="403" cy="240" rx="18" ry="27" fill="#b97c55"/>
+<path d="M200 220Q200 120 300 120T400 220Q400 320 345 358Q300 385 255 358Q200 320 200 220Z" fill="#b97c55"/>
+<path d="M212 280Q225 355 300 372Q375 355 388 280Q370 330 335 325Q300 310 265 325Q230 330 212 280Z" fill="#2a1a12" opacity=".45"/>
+<g fill="#17100c" id="hair"></g>
+<path d="M232 208q25-14 48-2M320 206q23-12 48 2" stroke="#17100c" stroke-width="10" fill="none" stroke-linecap="round"/>
+<g class="lid"><ellipse cx="258" cy="235" rx="20" ry="12" fill="#fff"/><ellipse cx="342" cy="235" rx="20" ry="12" fill="#fff"/><g id="eyes" fill="#1b100a"><circle cx="258" cy="235" r="8"/><circle cx="342" cy="235" r="8"/></g></g>
+<path d="M300 240q-4 34-16 48q16 10 32 0" stroke="#8d5637" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M268 310q32-12 64 0" stroke="#231610" stroke-width="8" fill="none" stroke-linecap="round"/>
+<ellipse id="mouth" cx="300" cy="327" rx="28" ry="6" fill="#6e2f2a"/>
+</g>
+<g class="arm l"><path d="M165 480Q70 610 225 620" stroke="#2b3342" stroke-width="66" fill="none" stroke-linecap="round"/><path d="M212 605q35-22 66 4q8 24-30 30q-40 3-36-34Z" fill="#b97c55"/></g>
+<g class="arm r"><path d="M435 480Q530 610 375 620" stroke="#2b3342" stroke-width="66" fill="none" stroke-linecap="round"/><path d="M388 605q-35-22-66 4q-8 24 30 30q40 3 36-34Z" fill="#b97c55"/></g>
+</svg>
+<div id="beam"></div><a id="gift" href="#"><small></small><b></b><small>Click to visit ↗</small></a>
+</main>
+<section id="chat"><h1>Ask my portfolio</h1><small>Guided answers that run in your browser. No AI model or API.</small><div id="log" aria-live="polite"></div><div id="chips"></div><form><input aria-label="Your question" placeholder="Ask about my projects, skills…" autocomplete="off" required><button>Ask</button></form></section>
+<script>
+const $=s=>document.querySelector(s);
+// hair curls
+for(let i=0;i<90;i++){const a=Math.PI*(1+(i%30)/29),r=72+Math.floor(i/30)*20,c=document.createElementNS('http://www.w3.org/2000/svg','circle');c.setAttribute('cx',300+Math.cos(a)*(r+14));c.setAttribute('cy',212+Math.sin(a)*r);c.setAttribute('r',15+i%4*2);$('#hair').append(c)}
+// [chip, keywords, answer, link title, url]
+const K=[
+['Projects','project build built work asset management app code python mysql',"My main project is an Asset Management System in Python and MySQL, with bcrypt logins and five departments.",'Asset Management System','projects.html#ams'],
+['Achievements','achievement award honour honor win rank certificate prize',"I secured All India Rank 1025 in the Ramanujan National Maths Challenge, was a Top 10 Intern at Lynkube and won an Earth Day newsletter design contest.",'My honours','honours.html'],
+['Skills','skill language tech stack sql llm agent rag know',"I work with Python, SQL, MySQL and C. I'm exploring LLMs and agents, and learning RAG.",'My skills','skills.html'],
+['Education','education study college university school degree amity journey story experience intern internship',"I'm studying B.Tech CSE (AI & ML) at Amity University, Noida, class of 2030. I've also interned in finance at GeniusHub.",'My journey','journey.html'],
+['Design','design magazine layout creative silicon polyglot',"I've designed computer science, language and junior school magazines.",'My design work','design.html'],
+['Contact','contact email hire reach message connect collaborate',"You can reach me at aadityaaadiverma@gmail.com or through the contact page.",'Contact me','contact.html'],
+['Résumé','resume résumé cv download',"Here is my résumé.",'Résumé (PDF)','resume.pdf'],
+['GitHub','github repo repository source',"My code lives on GitHub.",'My GitHub','https://github.com/aadityaaadiverma-maker'],
+['LinkedIn','linkedin profile',"Let's connect on LinkedIn.",'My LinkedIn','https://www.linkedin.com/in/aaditya-verma-ba75681b7'],
+['Play chess','chess play game puzzle mate hobby sport',"I play chess, and I've put a mate in one in my city. I also swim and play cricket, badminton and table tennis.",'Solve my puzzle','play.html'],
+['About me','about who yourself you name hello hi hey',"Hi, I'm Aaditya. I like turning real problems into working software. Ask me about my projects or achievements.",'About me','about.html']];
+const say=(t,u)=>{const p=document.createElement('p');if(u)p.className='u';p.textContent=t;$('#log').append(p);$('#log').scrollTop=1e6;return p};
+let timers=[];
+function ask(q,pick){
+ timers.forEach(clearTimeout);clearInterval(timers.typer);document.body.classList.remove('gold','talk');say(q,true);
+ const words=q.toLowerCase().match(/[a-zé]+/g)||[];
+ const score=k=>k[1].split(' ').reduce((n,w)=>n+(words.some(x=>x===w||x===w+'s')?(k[0]==='About me'?1:3):0),0);
+ const best=pick||K.map(k=>[score(k),k]).sort((a,b)=>b[0]-a[0]).find(x=>x[0])?.[1];
+ const text=best?best[2]:"I don't have an answer for that yet. Try one of the buttons below.";
+ const p=say('');let i=0;document.body.classList.add('talk');
+ timers.typer=setInterval(()=>{p.textContent=text.slice(0,i+=2);$('#log').scrollTop=1e6;if(i>=text.length){clearInterval(timers.typer);document.body.classList.remove('talk')}},28);
+ if(!best)return;
+ timers=Object.assign([setTimeout(()=>{const g=$('#gift');g.href=best[4];g.querySelector('small').textContent=best[0];g.querySelector('b').textContent=best[3];
+  if(best[4].startsWith('http')){g.target='_blank';g.rel='noopener'}else g.removeAttribute('target');
+  document.body.classList.add('gold');
+  for(let n=0;n<28;n++){const s=document.createElement('i');s.className='spark';s.style.left=25+Math.random()*50+'%';s.style.animationDelay=Math.random()*.9+'s';$('#stage').append(s);setTimeout(()=>s.remove(),3000)}},500)],{typer:timers.typer});
+}
+for(const k of K){const b=document.createElement('button');b.type='button';b.textContent=k[0];b.onclick=()=>ask(k[0],k);$('#chips').append(b)}
+$('form').onsubmit=e=>{e.preventDefault();const i=$('input'),q=i.value.trim();if(q)ask(q);i.value=''};
+addEventListener('pointermove',e=>{const r=$('#me').getBoundingClientRect();$('#eyes').style.transform=`translate(${Math.max(-8,Math.min(8,(e.clientX-r.left-r.width/2)/40))}px,${Math.max(-4,Math.min(4,(e.clientY-r.top-r.height/3)/60))}px)`});
+say("Hi, I'm Aaditya. Ask me to show you my projects, achievements or anything else.");
+</script></body></html>
